@@ -27,7 +27,7 @@ while True:
     server_socket.sendto(response.encode(), client_address)
 
 
-
+# Output:
 # UDP Server is running...
 # Waiting for client messages...
 # Client: hello server
